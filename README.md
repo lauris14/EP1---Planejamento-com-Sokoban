@@ -249,3 +249,7 @@ Saída (custo/crescimento variam por instância, mas o formato é sempre o mesmo
 
 - `solucao.py` — implementação completa
 - `README.md` — explicações pedidas no enunciado
+
+## Grupo
+- Larissa Nascimento Caetano
+- Gabriel Lopes Peixoto
